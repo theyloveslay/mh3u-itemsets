@@ -1,0 +1,92 @@
+{
+  "title_id": "00040000000B1D00",
+  "region": "EU",
+  "experimental": true,
+  "live_tested": false,
+  "source_sha256": "fb60817c7dbc0c246f14c4525bfc5ff7fc14698b99781e3d9f77fdeec0e83b6d",
+  "existing_patch_sha256": null,
+  "payload_base": "0xd9a000",
+  "payload_bytes": 53248,
+  "bootstrap": "0xaff800",
+  "bootstrap_bytes": 124,
+  "existing_entry": "0x100024",
+  "hooks": {
+    "0x5e8d30": {
+      "handler": "item_ui_box_step",
+      "address": "0xd9cce0",
+      "original": "0xd9a870"
+    },
+    "0x3be3b0": {
+      "handler": "item_root_draw",
+      "address": "0xd9b364",
+      "original": "0xd9a888"
+    },
+    "0x2b24e0": {
+      "handler": "item_draw_options",
+      "address": "0xd9bad4",
+      "original": "0xd9a8a0"
+    },
+    "0x2a2374": {
+      "handler": "item_character_applied",
+      "address": "0xd9cc00",
+      "original": "0xd9a8b8"
+    },
+    "0x3e4a44": {
+      "handler": "item_animation_step",
+      "address": "0xd9c664",
+      "original": "0xd9a8d0"
+    },
+    "0x974fc0": {
+      "handler": "item_menu_draw",
+      "address": "0xd9c974",
+      "original": "0xd9a8ec"
+    }
+  },
+  "text_bindings": {
+    "list_help_first": 599,
+    "warning": 607,
+    "blade_banner": 608,
+    "gunner_banner": 609,
+    "result_loaded": 610,
+    "result_partial": 611,
+    "browse_partial": 612,
+    "error_empty": 613,
+    "error_wrong_pouch": 614,
+    "error_box_full": 615,
+    "error_invalid": 616,
+    "result_registered": 617,
+    "result_unregistered": 618,
+    "error_storage": 619,
+    "error_save": 620,
+    "error_keyboard": 621,
+    "main_label": 395,
+    "submenu_first": 433,
+    "main_help_first": 180
+  },
+  "target_sha256": "eb35dc2806bb5a40a6ee35ca24c53e1c740f97a7344e91988c187337ef63c67c",
+  "exheader_changes": [
+    "Data segment expanded for payload and zero-initialized state",
+    "Direct SD read/write and ARM9 SD capability",
+    "Required SVCs including OpenProcess"
+  ],
+  "outputs": {
+    "code.bps": {
+      "bytes": 970979,
+      "sha256": "4b625813e2a910dff18dba95f0fdeebf82807adf3fb2b3374bdd18d306781b76"
+    },
+    "exheader.bps": {
+      "bytes": 69,
+      "sha256": "fac73f88f899e9f8f515cbcb21e68d8f5d4a6ee79badc48076a0eb8fac2ad3ae"
+    },
+    "ID_lb_eng.arc.bps": {
+      "bytes": 30256,
+      "sha256": "efaa7c44c12f8db1828b4cebcdbf9149502fe85632deca3f28f6b6a9a4940259"
+    }
+  },
+  "limitations": [
+    "No live Azahar or 3DS test",
+    "Native screen placement and popup alignment need visual verification",
+    "Character creation path not yet tested",
+    "Supplied baseline existing patch may differ from a later combined Raw Unbloat patch"
+  ]
+}
