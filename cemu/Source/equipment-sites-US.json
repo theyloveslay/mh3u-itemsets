@@ -1,0 +1,246 @@
+{
+  "region": "US",
+  "hooks": {
+    "35231468": "eq_address_021996ec",
+    "35242860": "eq_address_0219c36c",
+    "35245820": "eq_address_0219cefc",
+    "35246044": "eq_address_0219cfdc",
+    "35246112": "eq_address_0219d020",
+    "35246428": "eq_address_0219d15c",
+    "35626420": "eq_address_021f9db4",
+    "35629608": "eq_address_021faa28",
+    "35630252": "eq_address_021facac",
+    "35630860": "eq_address_021faf0c",
+    "35630944": "eq_address_021faf60",
+    "35632084": "eq_address_021fb3d4",
+    "35632168": "eq_address_021fb428",
+    "35633112": "eq_address_021fb7d8",
+    "35633704": "eq_address_021fba28",
+    "35633788": "eq_address_021fba7c",
+    "35634904": "eq_address_021fbed8",
+    "35634988": "eq_address_021fbf2c",
+    "35661804": "eq_address_022027ec",
+    "35661836": "eq_address_0220280c",
+    "35661868": "eq_address_0220282c",
+    "35661900": "eq_address_0220284c",
+    "35661932": "eq_address_0220286c",
+    "35661964": "eq_address_0220288c",
+    "35661996": "eq_address_022028ac",
+    "40533544": "eq_address_026a7e28",
+    "40915128": "eq_address_027050b8",
+    "40237100": "eq_address_0265f82c",
+    "40404968": "eq_address_026887e8",
+    "41200656": "eq_address_0274ac10",
+    "35231604": "eq_sync_02199774",
+    "35246012": "eq_sync_0219cfbc",
+    "35246100": "eq_sync_0219d014",
+    "35246532": "eq_sync_0219d1c4",
+    "35233160": "eq_save_entry",
+    "35233236": "eq_load_entry"
+  },
+  "patches": {
+    "35243084": 672923768,
+    "35246092": 738590840,
+    "35246196": 671809656,
+    "35246320": 673054840,
+    "35246524": 738852984,
+    "35630112": 671088760,
+    "35631192": 671088760,
+    "35631840": 671613048,
+    "35633052": 671088760,
+    "35633648": 671088760,
+    "35634704": 671613048,
+    "35625320": 960495736,
+    "35630120": 950009975,
+    "35631204": 964690039,
+    "35631848": 958398583,
+    "35633656": 952107127,
+    "35634712": 958398583,
+    "40533460": 950009871,
+    "40402460": 950009860
+  },
+  "address_bridges": [
+    {
+      "US": "0x21996ec",
+      "target": "0x21996ec",
+      "word": "0xb41e4fa8",
+      "wrapper": "eq_address_021996ec"
+    },
+    {
+      "US": "0x219c36c",
+      "target": "0x219c36c",
+      "word": "0xa4e64fa8",
+      "wrapper": "eq_address_0219c36c"
+    },
+    {
+      "US": "0x219cefc",
+      "target": "0x219cefc",
+      "word": "0xb7da4fa8",
+      "wrapper": "eq_address_0219cefc"
+    },
+    {
+      "US": "0x219cfdc",
+      "target": "0x219cfdc",
+      "word": "0xa5284fa8",
+      "wrapper": "eq_address_0219cfdc"
+    },
+    {
+      "US": "0x219d020",
+      "target": "0x219d020",
+      "word": "0xa00c4fa8",
+      "wrapper": "eq_address_0219d020"
+    },
+    {
+      "US": "0x219d15c",
+      "target": "0x219d15c",
+      "word": "0x38eb4fa8",
+      "wrapper": "eq_address_0219d15c"
+    },
+    {
+      "US": "0x21f9db4",
+      "target": "0x21f9db4",
+      "word": "0x38dd4fa8",
+      "wrapper": "eq_address_021f9db4"
+    },
+    {
+      "US": "0x21faa28",
+      "target": "0x21faa28",
+      "word": "0xa1364fa8",
+      "wrapper": "eq_address_021faa28"
+    },
+    {
+      "US": "0x21facac",
+      "target": "0x21facac",
+      "word": "0xa4964fa8",
+      "wrapper": "eq_address_021facac"
+    },
+    {
+      "US": "0x21faf0c",
+      "target": "0x21faf0c",
+      "word": "0x39274fe0",
+      "wrapper": "eq_address_021faf0c"
+    },
+    {
+      "US": "0x21faf60",
+      "target": "0x21faf60",
+      "word": "0x398a4fe0",
+      "wrapper": "eq_address_021faf60"
+    },
+    {
+      "US": "0x21fb3d4",
+      "target": "0x21fb3d4",
+      "word": "0x38e64fe0",
+      "wrapper": "eq_address_021fb3d4"
+    },
+    {
+      "US": "0x21fb428",
+      "target": "0x21fb428",
+      "word": "0x38ec4fe0",
+      "wrapper": "eq_address_021fb428"
+    },
+    {
+      "US": "0x21fb7d8",
+      "target": "0x21fb7d8",
+      "word": "0x38f54fa8",
+      "wrapper": "eq_address_021fb7d8"
+    },
+    {
+      "US": "0x21fba28",
+      "target": "0x21fba28",
+      "word": "0x396a4fe0",
+      "wrapper": "eq_address_021fba28"
+    },
+    {
+      "US": "0x21fba7c",
+      "target": "0x21fba7c",
+      "word": "0x398b4fe0",
+      "wrapper": "eq_address_021fba7c"
+    },
+    {
+      "US": "0x21fbed8",
+      "target": "0x21fbed8",
+      "word": "0x38c54fe0",
+      "wrapper": "eq_address_021fbed8"
+    },
+    {
+      "US": "0x21fbf2c",
+      "target": "0x21fbf2c",
+      "word": "0x398b4fe0",
+      "wrapper": "eq_address_021fbf2c"
+    },
+    {
+      "US": "0x22027ec",
+      "target": "0x22027ec",
+      "word": "0xa8084fa8",
+      "wrapper": "eq_address_022027ec"
+    },
+    {
+      "US": "0x220280c",
+      "target": "0x220280c",
+      "word": "0xa8084fb2",
+      "wrapper": "eq_address_0220280c"
+    },
+    {
+      "US": "0x220282c",
+      "target": "0x220282c",
+      "word": "0xa80a4faa",
+      "wrapper": "eq_address_0220282c"
+    },
+    {
+      "US": "0x220284c",
+      "target": "0x220284c",
+      "word": "0xa80a4fac",
+      "wrapper": "eq_address_0220284c"
+    },
+    {
+      "US": "0x220286c",
+      "target": "0x220286c",
+      "word": "0xa8094fae",
+      "wrapper": "eq_address_0220286c"
+    },
+    {
+      "US": "0x220288c",
+      "target": "0x220288c",
+      "word": "0xa80a4fb0",
+      "wrapper": "eq_address_0220288c"
+    },
+    {
+      "US": "0x22028ac",
+      "target": "0x22028ac",
+      "word": "0xa80a4fb4",
+      "wrapper": "eq_address_022028ac"
+    },
+    {
+      "US": "0x26a7e28",
+      "target": "0x26a7e28",
+      "word": "0x3b5d4fa8",
+      "wrapper": "eq_address_026a7e28"
+    },
+    {
+      "US": "0x27050b8",
+      "target": "0x27050b8",
+      "word": "0x3bec4fe0",
+      "wrapper": "eq_address_027050b8"
+    },
+    {
+      "US": "0x265f82c",
+      "target": "0x265f82c",
+      "word": "0x38cb4fa8",
+      "wrapper": "eq_address_0265f82c"
+    },
+    {
+      "US": "0x26887e8",
+      "target": "0x26887e8",
+      "word": "0x3bec4fe0",
+      "wrapper": "eq_address_026887e8"
+    },
+    {
+      "US": "0x274ac10",
+      "target": "0x274ac10",
+      "word": "0x38fa4fa8",
+      "wrapper": "eq_address_0274ac10"
+    }
+  ],
+  "US_sha256": "39f04242e113c807e5e9a25b85c8f4c5a1130f9b55d1b8d2facca650f4605236",
+  "target_sha256": "39f04242e113c807e5e9a25b85c8f4c5a1130f9b55d1b8d2facca650f4605236"
+}

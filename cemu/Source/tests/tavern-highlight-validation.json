@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "cases": 4,
+  "checks": [
+    "Fixed native setup uses the correct commonMaki receiver and four rows",
+    "Native option loop retains exactly the selected yellow frame on all four rows",
+    "No frame initialization runs after row selection; native Item Sets fourth label remains"
+  ],
+  "limitations": [
+    "Frame/visibility/text GPU endpoints are simulated; live Cemu visual test still required"
+  ]
+}
